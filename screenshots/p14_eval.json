@@ -1,0 +1,107 @@
+[
+  {
+    "query": "Kategori Oranye/Senja (Monument Valley)",
+    "top3": [
+      [
+        "Grand Canyon",
+        57.21
+      ],
+      [
+        "Daun Ginkgo Kuning",
+        31.46
+      ],
+      [
+        "Santorini Yunani",
+        26.27
+      ]
+    ],
+    "lowest": [
+      "Bunga Matahari",
+      1.53
+    ]
+  },
+  {
+    "query": "Kategori Biru/Laut (Bora Bora)",
+    "top3": [
+      [
+        "Gurun Sahara",
+        14.36
+      ],
+      [
+        "Great Barrier Reef",
+        12.22
+      ],
+      [
+        "Grand Canyon",
+        8.03
+      ]
+    ],
+    "lowest": [
+      "Ladang Bunga Canola",
+      0.39
+    ]
+  },
+  {
+    "query": "Kategori Hijau/Hutan (Black Forest)",
+    "top3": [
+      [
+        "Hutan Amazon",
+        39.64
+      ],
+      [
+        "Kepulauan Raja Ampat",
+        33.59
+      ],
+      [
+        "Daun Ginkgo Kuning",
+        32.43
+      ]
+    ],
+    "lowest": [
+      "Hutan Bambu Arashiyama",
+      5.98
+    ]
+  },
+  {
+    "query": "Kategori Kuning/Bunga (Daffodil)",
+    "top3": [
+      [
+        "Kepulauan Raja Ampat",
+        28.26
+      ],
+      [
+        "Bunga Matahari",
+        27.9
+      ],
+      [
+        "Hutan Amazon",
+        18.93
+      ]
+    ],
+    "lowest": [
+      "Gurun Sahara",
+      3.64
+    ]
+  },
+  {
+    "query": "Grand Canyon (gambar di database)",
+    "top3": [
+      [
+        "Grand Canyon",
+        100.0
+      ],
+      [
+        "Daun Ginkgo Kuning",
+        49.09
+      ],
+      [
+        "Santorini Yunani",
+        46.24
+      ]
+    ],
+    "lowest": [
+      "Great Barrier Reef",
+      11.19
+    ]
+  }
+]
